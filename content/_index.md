@@ -41,5 +41,5 @@ Aug 2016 - May 2022
 
 ## Contact {#contact}
 
--   Email: [polanco2@msu.edu](mailto:polanco2@msu.edu)
--	Alternative Email: [luispolancocontreras@@gmail](luispolancocontreras@gmail.com)
+-   Email: [luispolancocontreras@gmail.com](mailto:luispolancocontreras@gmail.com)
+-	Alternative Email: luispolancocontreras@gmail.com

@@ -36,7 +36,7 @@ hardWraps = true
     # https://highlightjs.org
     highlightjs = true
     highlightjsstyle = "github"
-   
+    
     # please choose either GraphComment or Disqus or Utterances
     #GraphCommentId = "..."
     #UtterancesRepo = "..." # https://utteranc.es/
@@ -58,7 +58,7 @@ hardWraps = true
     #stackoverflow = "<username>"
     #telegram = "<username>"
     # orcid = "<xxxx-xxxx-xxxx-xxxx>"
-    email = "polanco2@msu.edu"
+    email = "luispolancocontreras@gmail.com"
     # gravatar = "your-email@example.com"
     # pgpkey = "<path-to-your-key-in-/static>"
 
@@ -71,34 +71,46 @@ hardWraps = true
     url = "/about/"
 
 [[menu.main]]
+    name = "Education"
+    identifier = "education"
+    weight = 200
+    url = "/education/"
+
+[[menu.main]]
+    name = "Professional Experience"
+    identifier = "experience"
+    weight = 300
+    url = "/experience/"
+
+[[menu.main]]
     name = "Projects"
     identifier = "projects"
-    weight = 200
+    weight = 400
     url = "/projects/"
 
 [[menu.main]]
     name = "Publications"
     identifier = "Publications"
-    weight = 300
+    weight = 400
     url = "/publications/"
 
 [[menu.main]]
     name = "Talks"
     identifier = "Talks"
-    weight = 400
+    weight = 500
     url = "/talks/"
 
 [[menu.main]]
     name = "Teaching"
     identifier = "Teaching"
-    weight = 500
+    weight = 600
     url = "/teaching/"
 
 [[menu.main]]
     name = "CV"
     identifier = "CV"
     weight = 600
-    url = "../pdfs/Resume_Luis_Polanco.pdf"
+    url = "/resume/"
 
 [[menu.main]]
     name = "Random"
